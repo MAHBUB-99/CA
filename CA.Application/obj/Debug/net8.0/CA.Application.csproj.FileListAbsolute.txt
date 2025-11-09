@@ -1,0 +1,16 @@
+F:\C#\CA\CA.Application\bin\Debug\net8.0\CA.Application.deps.json
+F:\C#\CA\CA.Application\bin\Debug\net8.0\CA.Application.dll
+F:\C#\CA\CA.Application\bin\Debug\net8.0\CA.Application.pdb
+F:\C#\CA\CA.Application\obj\Debug\net8.0\CA.Application.GeneratedMSBuildEditorConfig.editorconfig
+F:\C#\CA\CA.Application\obj\Debug\net8.0\CA.Application.AssemblyInfoInputs.cache
+F:\C#\CA\CA.Application\obj\Debug\net8.0\CA.Application.AssemblyInfo.cs
+F:\C#\CA\CA.Application\obj\Debug\net8.0\CA.Application.csproj.CoreCompileInputs.cache
+F:\C#\CA\CA.Application\obj\Debug\net8.0\CA.Application.sourcelink.json
+F:\C#\CA\CA.Application\obj\Debug\net8.0\CA.Application.dll
+F:\C#\CA\CA.Application\obj\Debug\net8.0\refint\CA.Application.dll
+F:\C#\CA\CA.Application\obj\Debug\net8.0\CA.Application.pdb
+F:\C#\CA\CA.Application\obj\Debug\net8.0\ref\CA.Application.dll
+F:\C#\CA\CA.Application\bin\Debug\net8.0\CA.Core.dll
+F:\C#\CA\CA.Application\bin\Debug\net8.0\CA.Core.pdb
+F:\C#\CA\CA.Application\obj\Debug\net8.0\CA.Application.csproj.AssemblyReference.cache
+F:\C#\CA\CA.Application\obj\Debug\net8.0\CA.Appli.37BE4952.Up2Date

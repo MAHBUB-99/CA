@@ -1,0 +1,12 @@
+F:\C#\CA\CA.Core\bin\Debug\net8.0\CA.Core.deps.json
+F:\C#\CA\CA.Core\bin\Debug\net8.0\CA.Core.dll
+F:\C#\CA\CA.Core\bin\Debug\net8.0\CA.Core.pdb
+F:\C#\CA\CA.Core\obj\Debug\net8.0\CA.Core.GeneratedMSBuildEditorConfig.editorconfig
+F:\C#\CA\CA.Core\obj\Debug\net8.0\CA.Core.AssemblyInfoInputs.cache
+F:\C#\CA\CA.Core\obj\Debug\net8.0\CA.Core.AssemblyInfo.cs
+F:\C#\CA\CA.Core\obj\Debug\net8.0\CA.Core.csproj.CoreCompileInputs.cache
+F:\C#\CA\CA.Core\obj\Debug\net8.0\CA.Core.sourcelink.json
+F:\C#\CA\CA.Core\obj\Debug\net8.0\CA.Core.dll
+F:\C#\CA\CA.Core\obj\Debug\net8.0\refint\CA.Core.dll
+F:\C#\CA\CA.Core\obj\Debug\net8.0\CA.Core.pdb
+F:\C#\CA\CA.Core\obj\Debug\net8.0\ref\CA.Core.dll

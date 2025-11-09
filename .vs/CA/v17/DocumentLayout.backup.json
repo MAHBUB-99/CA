@@ -1,0 +1,330 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\C#\\CA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3FD049F4-C2CB-4DE9-AFBB-FD5C379A59C4}|CA.Application\\CA.Application.csproj|f:\\c#\\ca\\ca.application\\dtos\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FD049F4-C2CB-4DE9-AFBB-FD5C379A59C4}|CA.Application\\CA.Application.csproj|solutionrelative:ca.application\\dtos\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A74DE0B2-6016-40FC-88B0-851A8A5C9C17}|CA.API\\CA.API.csproj|f:\\c#\\ca\\ca.api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A74DE0B2-6016-40FC-88B0-851A8A5C9C17}|CA.API\\CA.API.csproj|solutionrelative:ca.api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FD049F4-C2CB-4DE9-AFBB-FD5C379A59C4}|CA.Application\\CA.Application.csproj|f:\\c#\\ca\\ca.application\\service\\studentservice\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FD049F4-C2CB-4DE9-AFBB-FD5C379A59C4}|CA.Application\\CA.Application.csproj|solutionrelative:ca.application\\service\\studentservice\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FD049F4-C2CB-4DE9-AFBB-FD5C379A59C4}|CA.Application\\CA.Application.csproj|f:\\c#\\ca\\ca.application\\mapper\\studentprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FD049F4-C2CB-4DE9-AFBB-FD5C379A59C4}|CA.Application\\CA.Application.csproj|solutionrelative:ca.application\\mapper\\studentprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A74DE0B2-6016-40FC-88B0-851A8A5C9C17}|CA.API\\CA.API.csproj|f:\\c#\\ca\\ca.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A74DE0B2-6016-40FC-88B0-851A8A5C9C17}|CA.API\\CA.API.csproj|solutionrelative:ca.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FD049F4-C2CB-4DE9-AFBB-FD5C379A59C4}|CA.Application\\CA.Application.csproj|f:\\c#\\ca\\ca.application\\iservice\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FD049F4-C2CB-4DE9-AFBB-FD5C379A59C4}|CA.Application\\CA.Application.csproj|solutionrelative:ca.application\\iservice\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6CBD121-4962-4852-89AE-4CB448B5C2B5}|CA.Core\\CA.Core.csproj|f:\\c#\\ca\\ca.core\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6CBD121-4962-4852-89AE-4CB448B5C2B5}|CA.Core\\CA.Core.csproj|solutionrelative:ca.core\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FD049F4-C2CB-4DE9-AFBB-FD5C379A59C4}|CA.Application\\CA.Application.csproj|f:\\c#\\ca\\ca.application\\dtos\\studentcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FD049F4-C2CB-4DE9-AFBB-FD5C379A59C4}|CA.Application\\CA.Application.csproj|solutionrelative:ca.application\\dtos\\studentcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A57C2E-F1CA-4876-A813-D38029FE35BE}|CA.Infrastructure\\CA.Infrastructure.csproj|f:\\c#\\ca\\ca.infrastructure\\repository\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2A57C2E-F1CA-4876-A813-D38029FE35BE}|CA.Infrastructure\\CA.Infrastructure.csproj|solutionrelative:ca.infrastructure\\repository\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FD049F4-C2CB-4DE9-AFBB-FD5C379A59C4}|CA.Application\\CA.Application.csproj|f:\\c#\\ca\\ca.application\\irepository\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FD049F4-C2CB-4DE9-AFBB-FD5C379A59C4}|CA.Application\\CA.Application.csproj|solutionrelative:ca.application\\irepository\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FD049F4-C2CB-4DE9-AFBB-FD5C379A59C4}|CA.Application\\CA.Application.csproj|f:\\c#\\ca\\ca.application\\ca.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3FD049F4-C2CB-4DE9-AFBB-FD5C379A59C4}|CA.Application\\CA.Application.csproj|solutionrelative:ca.application\\ca.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A74DE0B2-6016-40FC-88B0-851A8A5C9C17}|CA.API\\CA.API.csproj|f:\\c#\\ca\\ca.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A74DE0B2-6016-40FC-88B0-851A8A5C9C17}|CA.API\\CA.API.csproj|solutionrelative:ca.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\C#\\CA\\CA.Infrastructure\\Migrations\\20251107054421_Initial-Migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CA.Infrastructure\\Migrations\\20251107054421_Initial-Migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A74DE0B2-6016-40FC-88B0-851A8A5C9C17}|CA.API\\CA.API.csproj|f:\\c#\\ca\\ca.api\\ca.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A74DE0B2-6016-40FC-88B0-851A8A5C9C17}|CA.API\\CA.API.csproj|solutionrelative:ca.api\\ca.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A57C2E-F1CA-4876-A813-D38029FE35BE}|CA.Infrastructure\\CA.Infrastructure.csproj|f:\\c#\\ca\\ca.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2A57C2E-F1CA-4876-A813-D38029FE35BE}|CA.Infrastructure\\CA.Infrastructure.csproj|solutionrelative:ca.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6CBD121-4962-4852-89AE-4CB448B5C2B5}|CA.Core\\CA.Core.csproj|f:\\c#\\ca\\ca.core\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6CBD121-4962-4852-89AE-4CB448B5C2B5}|CA.Core\\CA.Core.csproj|solutionrelative:ca.core\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6CBD121-4962-4852-89AE-4CB448B5C2B5}|CA.Core\\CA.Core.csproj|f:\\c#\\ca\\ca.core\\ca.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C6CBD121-4962-4852-89AE-4CB448B5C2B5}|CA.Core\\CA.Core.csproj|solutionrelative:ca.core\\ca.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6CBD121-4962-4852-89AE-4CB448B5C2B5}|CA.Core\\CA.Core.csproj|f:\\c#\\ca\\ca.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6CBD121-4962-4852-89AE-4CB448B5C2B5}|CA.Core\\CA.Core.csproj|solutionrelative:ca.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 245,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "F:\\C#\\CA\\CA.API\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "CA.API\\Controllers\\StudentController.cs",
+              "ToolTip": "F:\\C#\\CA\\CA.API\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "CA.API\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T06:49:06.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentProfile.cs",
+              "DocumentMoniker": "F:\\C#\\CA\\CA.Application\\Mapper\\StudentProfile.cs",
+              "RelativeDocumentMoniker": "CA.Application\\Mapper\\StudentProfile.cs",
+              "ToolTip": "F:\\C#\\CA\\CA.Application\\Mapper\\StudentProfile.cs",
+              "RelativeToolTip": "CA.Application\\Mapper\\StudentProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T06:35:13.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "F:\\C#\\CA\\CA.Application\\Service\\StudentService\\StudentService.cs",
+              "RelativeDocumentMoniker": "CA.Application\\Service\\StudentService\\StudentService.cs",
+              "ToolTip": "F:\\C#\\CA\\CA.Application\\Service\\StudentService\\StudentService.cs",
+              "RelativeToolTip": "CA.Application\\Service\\StudentService\\StudentService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwBsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T06:32:46.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentDto.cs",
+              "DocumentMoniker": "F:\\C#\\CA\\CA.Application\\DTOs\\StudentDto.cs",
+              "RelativeDocumentMoniker": "CA.Application\\DTOs\\StudentDto.cs",
+              "ToolTip": "F:\\C#\\CA\\CA.Application\\DTOs\\StudentDto.cs*",
+              "RelativeToolTip": "CA.Application\\DTOs\\StudentDto.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T06:30:45.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentCreateDto.cs",
+              "DocumentMoniker": "F:\\C#\\CA\\CA.Application\\DTOs\\StudentCreateDto.cs",
+              "RelativeDocumentMoniker": "CA.Application\\DTOs\\StudentCreateDto.cs",
+              "ToolTip": "F:\\C#\\CA\\CA.Application\\DTOs\\StudentCreateDto.cs",
+              "RelativeToolTip": "CA.Application\\DTOs\\StudentCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T06:29:24.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "F:\\C#\\CA\\CA.Application\\IService\\IStudentService.cs",
+              "RelativeDocumentMoniker": "CA.Application\\IService\\IStudentService.cs",
+              "ToolTip": "F:\\C#\\CA\\CA.Application\\IService\\IStudentService.cs",
+              "RelativeToolTip": "CA.Application\\IService\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T06:27:36.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "F:\\C#\\CA\\CA.Infrastructure\\Repository\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "CA.Infrastructure\\Repository\\StudentRepository.cs",
+              "ToolTip": "F:\\C#\\CA\\CA.Infrastructure\\Repository\\StudentRepository.cs",
+              "RelativeToolTip": "CA.Infrastructure\\Repository\\StudentRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T06:18:11.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\C#\\CA\\CA.API\\Program.cs",
+              "RelativeDocumentMoniker": "CA.API\\Program.cs",
+              "ToolTip": "F:\\C#\\CA\\CA.API\\Program.cs",
+              "RelativeToolTip": "CA.API\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T05:40:08.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IStudentRepository.cs",
+              "DocumentMoniker": "F:\\C#\\CA\\CA.Application\\IRepository\\IStudentRepository.cs",
+              "RelativeDocumentMoniker": "CA.Application\\IRepository\\IStudentRepository.cs",
+              "ToolTip": "F:\\C#\\CA\\CA.Application\\IRepository\\IStudentRepository.cs",
+              "RelativeToolTip": "CA.Application\\IRepository\\IStudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T06:12:31.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CA.Application",
+              "DocumentMoniker": "F:\\C#\\CA\\CA.Application\\CA.Application.csproj",
+              "RelativeDocumentMoniker": "CA.Application\\CA.Application.csproj",
+              "ToolTip": "F:\\C#\\CA\\CA.Application\\CA.Application.csproj",
+              "RelativeToolTip": "CA.Application\\CA.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-07T06:11:41.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Student.cs",
+              "DocumentMoniker": "F:\\C#\\CA\\CA.Core\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "CA.Core\\Entities\\Student.cs",
+              "ToolTip": "F:\\C#\\CA\\CA.Core\\Entities\\Student.cs",
+              "RelativeToolTip": "CA.Core\\Entities\\Student.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T05:22:32.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20251107054421_Initial-Migration.cs",
+              "DocumentMoniker": "F:\\C#\\CA\\CA.Infrastructure\\Migrations\\20251107054421_Initial-Migration.cs",
+              "RelativeDocumentMoniker": "CA.Infrastructure\\Migrations\\20251107054421_Initial-Migration.cs",
+              "ToolTip": "F:\\C#\\CA\\CA.Infrastructure\\Migrations\\20251107054421_Initial-Migration.cs",
+              "RelativeToolTip": "CA.Infrastructure\\Migrations\\20251107054421_Initial-Migration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T05:44:21.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\C#\\CA\\CA.API\\appsettings.json",
+              "RelativeDocumentMoniker": "CA.API\\appsettings.json",
+              "ToolTip": "F:\\C#\\CA\\CA.API\\appsettings.json",
+              "RelativeToolTip": "CA.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-07T05:42:02.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CA.API",
+              "DocumentMoniker": "F:\\C#\\CA\\CA.API\\CA.API.csproj",
+              "RelativeDocumentMoniker": "CA.API\\CA.API.csproj",
+              "ToolTip": "F:\\C#\\CA\\CA.API\\CA.API.csproj",
+              "RelativeToolTip": "CA.API\\CA.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-07T05:39:06.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "F:\\C#\\CA\\CA.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "CA.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "F:\\C#\\CA\\CA.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "CA.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T05:32:10.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "F:\\C#\\CA\\CA.Core\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "CA.Core\\Entities\\BaseEntity.cs",
+              "ToolTip": "F:\\C#\\CA\\CA.Core\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "CA.Core\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T05:21:24.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CA.Core",
+              "DocumentMoniker": "F:\\C#\\CA\\CA.Core\\CA.Core.csproj",
+              "RelativeDocumentMoniker": "CA.Core\\CA.Core.csproj",
+              "ToolTip": "F:\\C#\\CA\\CA.Core\\CA.Core.csproj",
+              "RelativeToolTip": "CA.Core\\CA.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-07T05:20:51.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "F:\\C#\\CA\\CA.Core\\Class1.cs",
+              "RelativeDocumentMoniker": "CA.Core\\Class1.cs",
+              "ToolTip": "F:\\C#\\CA\\CA.Core\\Class1.cs",
+              "RelativeToolTip": "CA.Core\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T05:19:45.3Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
